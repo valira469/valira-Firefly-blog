@@ -107,13 +107,13 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 				{
 					name: "GitHub",
 					icon: "fa7-brands:github",
-					url: "https://github.com/valira469/valira-Firely-blog",
+					url: "https://github.com/valira469/valira-Firefly-blog",
 					showName: true,
 				},
 				{
 					name: "Email",
 					icon: "fa7-solid:envelope",
-					url: "mailto:yifeiyi469@outlook.com",
+					url: "mailto:valira469@outlook.com",
 				},
 				//{
 				//	name: "Sponsor",

@@ -30,7 +30,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "Email",
 			icon: "fa7-solid:envelope",
-			url: "mailto:yifeiyi469@outlook.com",
+			url: "mailto:valira469@outlook.com",
 			showName: false,
 		},
 		{
