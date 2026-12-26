@@ -3,7 +3,7 @@
 - 昵称: 中文 "初篁玉纨" , 英文 "Valira" ; 早期玩游戏时喜欢起名"乙飞乙(YiFeiYi)" 。
 - 性别: 他/He/Him
 - 学习经历:
-  - 2013-6 ~ 2026-6: 在山西读高中
+  - 2023-6 ~ 2026-6: 在山西读高中
   - 2026-6 ~ now: 在广州读大学
 - 音乐:
   - 已经被音游曲吸引到离不开了
@@ -29,7 +29,7 @@
   - Browser: qutebrowser, 类似vim按键绑定的浏览器。
   - Window Manager: niri and hyprland, DE过于庞大所以舍弃了. **Keep it simple**
 - 联系方式
-  - 邮箱: valira469@outlook.com
+  - 邮箱: ``echo -n "dmFsaXJhNDY5QG91dGxvb2suY29t" | base64 -d``
   - [BiliBili](https://space.bilibili.com/701156607): 主要是看看音游和消遣，也会看一些搬运的技术视频
   - [Github Issues](https://github.com/valira469/valira-Firefly-blog/issues): 可以在本博客Issue区找到我
 
