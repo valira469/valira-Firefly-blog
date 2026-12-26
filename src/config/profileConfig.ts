@@ -27,12 +27,12 @@ export const profileConfig: ProfileConfig = {
 			url: "https://github.com/valira469",
 			showName: false,
 		},
-		{
-			name: "Email",
-			icon: "fa7-solid:envelope",
-			url: "mailto:valira469@outlook.com",
-			showName: false,
-		},
+		//{
+		//	name: "Email",
+		//	icon: "fa7-solid:envelope",
+		//	url: "mailto:valira469@outlook.com",
+		//	showName: false,
+		//},
 		{
 			name: "RSS",
 			icon: "fa7-solid:rss",

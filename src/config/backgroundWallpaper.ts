@@ -110,11 +110,11 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 					url: "https://github.com/valira469/valira-Firefly-blog",
 					showName: true,
 				},
-				{
-					name: "Email",
-					icon: "fa7-solid:envelope",
-					url: "mailto:valira469@outlook.com",
-				},
+				//{
+				//	name: "Email",
+				//	icon: "fa7-solid:envelope",
+				//	url: "mailto:valira469@outlook.com",
+				//},
 				//{
 				//	name: "Sponsor",
 				//	icon: "material-symbols:favorite",
